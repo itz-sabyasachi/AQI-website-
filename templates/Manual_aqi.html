@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predict AQI manually</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.42/build/spline-viewer.js"></script>
+</head>
+<body>
+    <spline-viewer class = "background" url="https://prod.spline.design/yLoiDgcvdmdZ33fv/scene.splinecode"></spline-viewer>
+    <h1 class = "home-head">Predict AQI Manully</h1><br>
+    <big class = "home-subhead">Enter The Values Of pollutants </big>
+    <form id="aqi-form">
+        
+        <div class="wrapper">
+
+        <div class = "output">
+            <section class = "screen" id="output-screen">
+                0
+            </section>
+        </div>
+
+        <div class = "input-row-1">
+
+        <div class = "input-1">
+        <label for = "fname">PM_2.5</label> <br>
+        <input type="text" id="fname" name="PM2.5">
+        </div>
+
+        <div class = "input-2">
+        <label for = "fname">PM_10</label> <br>
+        <input type="text" id="fname" name="PM10">
+        </div>
+
+        <div class = "input-3">            
+        <label for = "fname">SO2</label> <br>
+        <input type="text" id="fname" name="SO2">
+        </div>
+
+        </div>
+
+        <div class = "input-row-2">
+            
+        <div class="input-4">
+        <label for = "fname">NO2</label> <br>
+        <input type="text" id="fname" name="NO2">
+        </div>
+
+        <div class="input-5">
+        <label for = "fname">CO</label> <br>
+        <input type="text" id="fname" name="CO">
+        </div>
+
+        <div class="input-6">
+        <label for = "fname">O3</label> <br>
+        <input type="text" id="fname" name="O3">
+        </div>
+
+        </div>
+
+        </div>
+
+        <div class="submit-container">
+            <input type="submit">
+        </div>
+
+    </form>
+    <script src="../static/script.js"></script>
+</body>
+</html>
